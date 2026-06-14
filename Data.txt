@@ -1,0 +1,14 @@
+Java : Java is a programming language.
+Search Engine : Search engines are used to search data.
+Heap Sort : Heap sort is used to sort data in ascending and descending order.
+Binary Tree : Binary tree is a hierarchical data structure.
+Stack : Stack is a linear data structure that follows LIFO order.
+Queue : Queue is a linear data structure that follows FIFO order.
+Linked List : Linked list stores elements in nodes connected by references.
+HashMap : HashMap stores key-value pairs with fast lookup.
+Graph : Graph represents relationships between nodes and edges.
+Algorithm : Algorithm is a step-by-step procedure to solve problems.
+UCP : University of Central Punjab located in Lahore, Pakistan.
+UCP Faculty of IT : Offers BSCS, BSSE, MSCS, and PhD programs.
+UCP Faculty of Engineering : Provides Electrical, Mechanical, and Civil Engineering degrees.
+
